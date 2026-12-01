@@ -15,7 +15,8 @@ the map behind most riding apps and route planners.
 3. Allow location when the app asks. It needs it to know which road you are on.
 4. To update later, install the new version over the old one. Your rides are kept.
 
-Android 7.0 or later. Road data covers Florida only so far. To send what you find you need a free OpenStreetMap
+Android 7.0 or later. Road data covers all 50 states, DC and Puerto Rico: Florida comes with the app, and the
+others download from the app's Map data screen (5 to 50 MB a state). To send what you find you need a free OpenStreetMap
 account; you don't need one to record a ride or share its GPX.
 
 ## What it sends to OpenStreetMap
